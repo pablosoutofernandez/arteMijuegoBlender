@@ -1,0 +1,6 @@
+# Copias de seguridad de Blender
+*.blend1
+*.blend2
+*.blend@
+# Salidas temporales
+/out/
