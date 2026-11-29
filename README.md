@@ -4,7 +4,7 @@ Fuentes de arte del juego (repo de código: MiJuego). Los scripts que los proces
 (ver su `README.md` y la skill `arte-blender`); aquí solo hay `.blend` y referencias. Cada equipo apunta a este repo con
 la variable de entorno `ARTE_MIJUEGO` (por defecto `D:\proyectos\arteMijuegoBlender`).
 
-**Regla de oro: se edita el fuente; lo generado (variantes, rig) no se guarda aquí** porque lo rehacen los scripts.
+**Regla de oro: se edita el fuente; lo generado (variantes, rig) no se guarda aquí** porque lo rehacen los scripts. Excepción: `perdiz_rig.blend`, para abrirlo desde cualquier equipo.
 Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que un script sustituya un archivo.
 
 | Carpeta | Archivo | Qué es |
@@ -12,6 +12,7 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | `fauna/jabali/` | `jabali_fuente.blend` | Fuente del jabalí (media malla con Mirror, `Basis`, `diamond`, `mag_*`, ejes a mano). Era `Jabalí_fuente_v8.blend`. |
 | | `jabali_animaciones.blend` | Actions del jabalí sobre el rig (las que van al juego). Era `Jabalí_animaciones_v6.blend`. |
 | `fauna/perdiz/` | `perdiz_fuente.blend` | Fuente de la perdiz (media malla con Mirror). **Es el que se edita** (usuario, 2026-11-28); los ejes, el `diamond`, los `mag_*` y las variantes los genera `MiJuego/tools/blender/partridge/rebuild.sh` en `out/perdiz/`. |
+| | `perdiz_rig.blend` | **Generado** (variantes + rig de 23 huesos con IK en las patas; `MiJuego/tools/blender/partridge/rebuild.sh`). Se guarda aquí para abrirlo (usuario, 2026-11-29); no se edita: se rehace desde el fuente. |
 | | `perdiz_boceto.blend` | Boceto a mano del usuario (2026-11-27, pose alerta) del que salió el fuente: historia, ya no se edita. |
 | | `referencias/perdiz_alerta.jpg` | Foto de referencia del boceto. |
 
