@@ -15,5 +15,7 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | | `perdiz_rig.blend` | **Generado** (variantes + rig de 23 huesos con IK en las patas; `MiJuego/tools/blender/partridge/rebuild.sh`). Se guarda aquí para abrirlo (usuario, 2026-11-29); no se edita: se rehace desde el fuente. |
 | | `perdiz_boceto.blend` | Boceto a mano del usuario (2026-11-27, pose alerta) del que salió el fuente: historia, ya no se edita. |
 | | `referencias/perdiz_alerta.jpg` | Foto de referencia del boceto. |
+| `fauna/conejo/` | `conejo_fuente.blend` | Fuente del conejo (media malla con Mirror, `Basis`, `diamond`, 17 ejes libres, `mag_*`, grupos de vértices de las piezas y la gorguera aparte). **Es el que se edita**; las variantes las genera `MiJuego/tools/blender/rabbit/rebuild.sh` en `out/conejo/`. |
+| | `conejo_boceto.blend` | Modelo a mano del usuario (2026-12-03, agazapado) del que salió el fuente: es el punto 0,7 del camino Basis → diamond. Historia, ya no se edita. |
 
 Nombres sin tildes ni espacios. Commits en castellano, en imperativo.
