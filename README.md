@@ -17,5 +17,7 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | | `referencias/perdiz_alerta.jpg` | Foto de referencia del boceto. |
 | `fauna/conejo/` | `conejo_fuente.blend` | Fuente del conejo (media malla con Mirror, `Basis`, `diamond`, 17 ejes libres, `mag_*`, grupos de vértices de las piezas y la gorguera aparte). **Es el que se edita**; las variantes las genera `MiJuego/tools/blender/rabbit/rebuild.sh` en `out/conejo/`. |
 | | `conejo_boceto.blend` | Modelo a mano del usuario (2026-12-03, agazapado) del que salió el fuente: es el punto 0,7 del camino Basis → diamond. Historia, ya no se edita. |
+| `flora/encina/` | `encina.blend` | **Generado** por `MiJuego/tools/blender/flora/rebuild.sh --regenerar` (2026-12-06): 8 encinas de dehesa y 8 chaparros, dos LOD cada una, con sus datos (extras `flora`). Se guarda aquí para abrirlo; un retoque a mano se conserva si se exporta sin `--regenerar`. |
+| `flora/jara/` | `jara.blend` | Igual: 8 jaras pringosas. |
 
 Nombres sin tildes ni espacios. Commits en castellano, en imperativo.
