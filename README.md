@@ -17,6 +17,9 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | | `referencias/perdiz_alerta.jpg` | Foto de referencia del boceto. |
 | `fauna/conejo/` | `conejo_fuente.blend` | Fuente del conejo (media malla con Mirror, `Basis`, `diamond`, 17 ejes libres, `mag_*`, grupos de vértices de las piezas y la gorguera aparte). **Es el que se edita**; las variantes las genera `MiJuego/tools/blender/rabbit/rebuild.sh` en `out/conejo/`. |
 | | `conejo_boceto.blend` | Modelo a mano del usuario (2026-12-03, agazapado) del que salió el fuente: es el punto 0,7 del camino Basis → diamond. Historia, ya no se edita. |
+| `personaje/` | `chico_fuente.blend` | Fuente del personaje (2026-12-07; brief en `MiJuego/docs/arte/personaje.md`): el chico adolescente, base de todos los personajes (los ejes de sexo, edad, complexión y cara irán encima). Malla de TRELLIS desde la imagen del usuario, con las costuras unidas (una pieza cerrada, ~8 100 triángulos), escalada a 1,70 m con la gorra, mirando a -Y y con la textura empaquetada. **Es el que se edita.** |
+| | `referencias/chico_hoja.png`, `chico_frente.png` | Hoja de personaje (frente, lado y espalda) y vista de frente de la que salió el modelo. |
+| | `referencias/chico_trellis.glb` | Lo que dio TRELLIS, sin tocar. |
 | `flora/encina/` | `encina.blend` | **Generado** por `MiJuego/tools/blender/flora/rebuild.sh --regenerar` (2026-12-06): 8 encinas de dehesa y 8 chaparros, dos LOD cada una, con sus datos (extras `flora`). Se guarda aquí para abrirlo; un retoque a mano se conserva si se exporta sin `--regenerar`. |
 | `flora/jara/` | `jara.blend` | Igual: 8 jaras pringosas. |
 
