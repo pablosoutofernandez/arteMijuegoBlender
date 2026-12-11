@@ -10,7 +10,8 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | Carpeta | Archivo | Qué es |
 |---|---|---|
 | `fauna/jabali/` | `jabali_fuente.blend` | Fuente del jabalí (media malla con Mirror, `Basis`, `diamond`, `mag_*`, ejes a mano). Era `Jabalí_fuente_v8.blend`. |
-| | `jabali_animaciones.blend` | Actions del jabalí sobre el rig (las que van al juego). Era `Jabalí_animaciones_v6.blend`. |
+| | `jabali_animaciones.blend` | Actions del jabalí sobre el rig, hechas para el cuerpo anterior. Era `Jabalí_animaciones_v6.blend`. Se edita aquí si se retocan los clips; después se vuelven a adaptar con `retarget_legs.py`. |
+| | `jabali_animaciones_reorientadas.blend` | **Generado** (2026-12-10, `MiJuego/tools/blender/boar/retarget_legs.py`): los clips de arriba adaptados al cuerpo nuevo. **Son los que van al juego** (`rebuild.sh` y `update_anims.sh` los usan si están). |
 | `fauna/perdiz/` | `perdiz_fuente.blend` | Fuente de la perdiz (media malla con Mirror). **Es el que se edita** (usuario, 2026-11-28); los ejes, el `diamond`, los `mag_*` y las variantes los genera `MiJuego/tools/blender/partridge/rebuild.sh` en `out/perdiz/`. |
 | | `perdiz_rig.blend` | **Generado** (variantes + rig de 23 huesos con IK en las patas; `MiJuego/tools/blender/partridge/rebuild.sh`). Se guarda aquí para abrirlo (usuario, 2026-11-29); no se edita: se rehace desde el fuente. |
 | | `perdiz_boceto.blend` | Boceto a mano del usuario (2026-11-27, pose alerta) del que salió el fuente: historia, ya no se edita. |
