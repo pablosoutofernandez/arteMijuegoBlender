@@ -32,5 +32,6 @@ Git lleva la historia: nada de copias `_v1`, `_v2`. Cerrar Blender antes de que 
 | | `referencias/chica_hoja.png`, `chica_frente.png`, `chica_trellis.glb` | Su hoja (frente y espalda), la vista de frente recortada (mano derecha rehecha en espejo) y lo que dio TRELLIS. |
 | `flora/encina/` | `encina.blend` | **Generado** por `MiJuego/tools/blender/flora/rebuild.sh --regenerar` (2026-12-06): 8 encinas de dehesa y 8 chaparros, dos LOD cada una, con sus datos (extras `flora`). Se guarda aquí para abrirlo; un retoque a mano se conserva si se exporta sin `--regenerar`. |
 | `flora/jara/` | `jara.blend` | Igual: 8 jaras pringosas. |
+| `flora/pino/`, `flora/fresno/`, `flora/retama/`, `flora/zarza/` | `<especie>.blend` | Igual (2026-12-11): 8 pinos piñoneros, 8 fresnos, 8 retamas y 8 zarzas. |
 
 Nombres sin tildes ni espacios. Commits en castellano, en imperativo.
